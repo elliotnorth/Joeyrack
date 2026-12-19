@@ -1,0 +1,31 @@
+# Local settings and device data
+.env*
+*.conf
+*.pem
+*.key
+*.crt
+*.p12
+*.local
+private/
+.local/
+*.sqlite*
+inventory*.json
+cables.json
+notes.txt
+JoeyRack-*.json
+JoeyRack-*.txt
+*.log
+
+# Builds and captures
+build*/
+out/
+dist/
+*.zip
+*.exe
+*.user
+*.png
+!JoeyRack/assets/joey.png
+__pycache__/
+.DS_Store
+/JoeyGuard/joeyguard
+/JoeyGuard/JoeyGuard
