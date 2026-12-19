@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=JoeyRack Desktop
+Comment=Shared files, hardware, network and compute planning
+Exec=@BINARY@
+Icon=@ICON@
+Terminal=false
+StartupNotify=false
+Categories=Network;
+Keywords=JoeyRack;Proxmox;PoE;OPNsense;Juniper;
