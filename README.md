@@ -27,7 +27,7 @@ We have a Juniper EX3400 and we've used WireGuard to reach our shared files. We'
 | **03** &nbsp; Development | Staging, trusted builds and private previews |
 | **04** &nbsp; Operations | Monitoring, restore tests and the occasional game server or competition scoreboard |
 
-We'll use unprivileged LXC containers on Proxmox. No VMs. Staging gets its own machine, database and storage so we can reboot a build server without kicking anyone out of a document.
+We'll run both VMs and unprivileged LXC containers on Proxmox. Staging gets its own machine, database and storage so we can reboot a build server without kicking anyone out of a document.
 
 ## Remote access
 
