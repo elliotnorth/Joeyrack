@@ -24,8 +24,5 @@ dist/
 *.exe
 *.user
 *.png
-!JoeyRack/assets/joey.png
 __pycache__/
 .DS_Store
-/JoeyGuard/joeyguard
-/JoeyGuard/JoeyGuard
